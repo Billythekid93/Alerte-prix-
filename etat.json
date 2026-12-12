@@ -1,3 +1,7 @@
 {
-  "offset": 0
+  "offset": 0,
+  "bienvenue": true,
+  "echecs": {},
+  "variations": {},
+  "recap_date": "2026-12-12"
 }
