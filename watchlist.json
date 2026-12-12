@@ -1,0 +1,16 @@
+{
+  "recap_heure": 8,
+  "variation": {
+    "crypto": 5,
+    "actions": 3,
+    "forex": 1
+  },
+  "suivis": [
+    "BTC-USD",
+    "ETH-USD",
+    "^FCHI",
+    "^GSPC",
+    "EURUSD=X"
+  ],
+  "alertes": []
+}
